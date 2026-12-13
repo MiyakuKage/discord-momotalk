@@ -383,11 +383,11 @@
 /* Usernames */
 .username_2i8Bfm {
 	font-weight: 600 !important;
-    text-shadow: -1px -1px 0 var(--usernameoutline), 1px -1px 0 var(--usernameoutline), -1px 1px 0 var(--usernameoutline), 1px 1px 0 var(--usernameoutline);
-}
-/* Remove outline for user with effects */
-.username_2i8Bfm span, .username_2i8Bfm.usernameGradient_HG2xvK {
-    text-shadow: none;
+	   filter: 
+        drop-shadow( 1px  0px 0px var(--usernameoutline)) 
+        drop-shadow(-1px  0px 0px var(--usernameoutline))
+        drop-shadow( 0px  1px 0px var(--usernameoutline)) 
+        drop-shadow( 0px -1px 0px var(--usernameoutline));
 }
 
 /* DM List */
@@ -1053,8 +1053,12 @@ border-color: transparent !important;
 /* Usernames */
 .username_2i8Bfm {
 	color: var(--usernameLIGHT);
-	text-shadow: -1px -1px 0 var(--usernameoutlineLIGHT), 1px -1px 0 var(--usernameoutlineLIGHT), -1px 1px 0 var(--usernameoutlineLIGHT), 1px 1px 0 var(--usernameoutlineLIGHT);
-}
+	   filter: 
+        drop-shadow( 1px  0px 0px var(--usernameoutlineLIGHT)) 
+        drop-shadow(-1px  0px 0px var(--usernameoutlineLIGHT))
+        drop-shadow( 0px  1px 0px var(--usernameoutlineLIGHT)) 
+        drop-shadow( 0px -1px 0px var(--usernameoutlineLIGHT));
+		}
 
 
 /* NEW messages */
