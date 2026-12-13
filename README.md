@@ -36,6 +36,9 @@ Last Updated : 01/02/2026<br>
 <br><br>
 <hr>
 <h4>Changelog :</h4>
+      	 <br> 13/12/2026 <br>
+	- Usernames with effects/gradients finally have outlines<br>
+	- Also fixed characterposition being broken as the light mode one wasn't name properly, how has no one noticed this in 5 months?
       	 <br> 21/07/2026 <br>
 	- Fixed yet another issue with a light mode variable not being tied to light mode in the Release file
       	 <br> 21/07/2026 <br>
